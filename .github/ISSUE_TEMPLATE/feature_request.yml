@@ -1,0 +1,51 @@
+name: Feature Request
+description: Suggest a new feature for CQFOracle
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a feature! Please fill out the form below.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Feature Description
+      description: A clear and concise description of the feature
+      placeholder: Describe the feature you'd like to see...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: module
+    attributes:
+      label: Module
+      description: Which module does this feature relate to?
+      options:
+        - Portfolio Management
+        - Modern Portfolio Theory (MPT)
+        - Risk Management
+        - Options Pricing
+        - Fixed Income
+        - Monte Carlo
+        - Factor Models
+        - Time Series
+        - UI/UX
+        - API
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use Case
+      description: Describe how this feature would be used
+      placeholder: As a user, I want to...
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Any alternative solutions you've considered?

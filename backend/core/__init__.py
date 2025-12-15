@@ -1,0 +1,1 @@
+"""CqfOracle Core Module"""
